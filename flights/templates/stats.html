@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Estadísticas de Vuelos</title>
+</head>
+<body>
+    <h2>Estadísticas de Vuelos</h2>
+    <p>Vuelos Nacionales: {{ national_count }}</p>
+    <p>Vuelos Internacionales: {{ international_count }}</p>
+    <p>Precio promedio de los vuelos Nacionales: 
+        {% if avg_national_price %} 
+            {{ avg_national_price }} 
+        {% else %} 
+            N/A 
+        {% endif %}
+    </p>
+    <a href="{% url 'index' %}">Volver al inicio</a>
+</body>
+</html>
